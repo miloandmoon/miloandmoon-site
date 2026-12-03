@@ -545,3 +545,36 @@ a:focus-visible,button:focus-visible,select:focus-visible,[tabindex]:focus-visib
 .signup .tick{display:flex;gap:.5rem;align-items:center;font-weight:400}
 .signup button.cta{border:0;font:inherit;font-weight:800;cursor:pointer}
 .signup .fine{font-size:.85rem;color:var(--soft);margin-top:1rem}
+/* ⭐ The invitation band and the header link (3 Dec 2026). */
+.box-band .box-card{display:flex;flex-wrap:wrap;gap:22px;align-items:center;max-width:none;
+  grid-template-columns:none}
+.box-pics{display:flex;gap:10px;flex:0 0 auto}
+.box-pics img{width:120px;height:auto;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.18);background:#fff}
+.box-text{display:flex;flex-direction:column;gap:8px;flex:1 1 280px}
+.box-offers{display:flex;flex-wrap:wrap;gap:22px;margin:0 0 26px}
+.box-offer{display:flex;gap:14px;align-items:flex-start;flex:1 1 280px;max-width:520px;
+  background:var(--paper);color:var(--ink);border-radius:16px;padding:14px;text-decoration:none;
+  flex-wrap:wrap}
+.box-offer img{width:110px;height:auto;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.18);background:#fff}
+.box-offer p{flex:1 1 160px;margin:0}
+.library-list{font-size:1.1rem;line-height:1.8}
+.box-cards{display:flex;flex-wrap:wrap;gap:22px;margin-top:18px}
+.box-card{flex:1 1 260px;max-width:420px;display:grid;grid-template-columns:120px 1fr;
+  grid-template-rows:auto auto 1fr auto;column-gap:16px;row-gap:6px;align-items:start;
+  background:var(--paper);color:var(--ink);text-decoration:none;border-radius:18px;
+  padding:16px;box-shadow:0 6px 0 rgba(20,35,63,.14);position:relative}
+.box-cards .box-card img{grid-row:1 / span 4;width:120px;height:auto;border-radius:6px;
+  box-shadow:0 2px 6px rgba(0,0,0,.18);background:#fff}
+.box-card strong{font-family:var(--round);font-size:1.3rem;line-height:1.15;color:var(--accent)}
+.box-card .cta{margin-top:6px;justify-self:start}
+.box-card:hover{transform:translateY(-2px)}
+.box-free{justify-self:start;background:var(--c3);color:var(--accent);font-weight:800;
+  font-size:.75rem;letter-spacing:.06em;padding:2px 9px;border-radius:999px}
+header.site nav a.nav-cta{background:var(--c3);color:var(--accent);border-radius:999px;
+  padding:.25em .8em;font-weight:800}
+.sampler-ribbon{display:none}
+@media (max-width:820px){
+  header.site nav a.nav-cta{display:none}
+  .sampler-ribbon{display:block;background:var(--c3);color:var(--accent);text-align:center;
+    font-weight:800;padding:.55em 1em;text-decoration:none}
+}
