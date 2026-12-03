@@ -530,3 +530,18 @@ a:focus-visible,button:focus-visible,select:focus-visible,[tabindex]:focus-visib
   .book:hover .shelf img,.cta:hover,.cta:active,.social a:hover,.show-cover:hover,
   .free-card:hover,.tq-opt:hover,.vid:hover{transform:none}
 }
+
+/* ⭐ /box/ — the one form on the site (3 Dec 2026). */
+.signup{max-width:34rem;background:var(--paper);color:var(--ink);border-radius:22px;
+  padding:clamp(20px,4vw,36px);box-shadow:0 6px 0 rgba(20,35,63,.12)}
+.signup h2{margin-top:0}
+.signup label{display:block;font-weight:700;margin:.9rem 0 .35rem}
+.signup input[type=email]{width:100%;box-sizing:border-box;font:inherit;font-size:1.1rem;
+  padding:.7rem .9rem;border:2px solid var(--accent);border-radius:12px}
+.signup fieldset{border:0;padding:0;margin:1.1rem 0 0}
+.signup legend{font-weight:700;margin-bottom:.3rem}
+.signup fieldset label{display:inline-flex;gap:.4rem;align-items:center;font-weight:400;
+  margin:.2rem 1.2rem .2rem 0}
+.signup .tick{display:flex;gap:.5rem;align-items:center;font-weight:400}
+.signup button.cta{border:0;font:inherit;font-weight:800;cursor:pointer}
+.signup .fine{font-size:.85rem;color:var(--soft);margin-top:1rem}
