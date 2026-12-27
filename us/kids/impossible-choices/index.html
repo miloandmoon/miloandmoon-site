@@ -60,19 +60,19 @@
       <div class="tq-play">
         <p class="tq-stem">Would you rather&hellip;</p>
         <div class="tq-opts">
-          <button type="button" class="tq-opt">open every present at midnight and have none left in the morning</button>
+          <button type="button" class="tq-opt">carry a bag that always smells of one old banana</button>
           <span class="tq-or">or</span>
-          <button type="button" class="tq-opt">open one a day and still have three left at New Year</button>
+          <button type="button" class="tq-opt">sit in a room that always smells of one wet dog</button>
         </div>
         <p class="tq-foot"><span class="tq-count"></span><button type="button" class="cta tq-next" hidden>Next question &rarr;</button>
-          <a href="/us/free/wyr-christmas/">Print all fifteen, free &rarr;</a></p>
+          <a href="/us/free/wyr-gross/">Print all fifteen, free &rarr;</a></p>
       </div>
       <div class="tq-end" hidden>
-        <img src="/books/wyr-christmas/cover-us-sm.webp" alt="" width="360" height="466" loading="lazy">
+        <img src="/books/wyr-gross/cover-us-sm.webp" alt="" width="360" height="466" loading="lazy">
         <div>
           <p class="tq-stem">That was five. The book has 300.</p>
           <p>None of these five is in it. They come from the free set.</p>
-          <a class="cta" href="/us/books/wyr-christmas/">See the book &rarr;</a>
+          <a class="cta" href="/us/books/wyr-gross/">See the book &rarr;</a>
           <button type="button" class="tq-again">Play again</button>
         </div>
       </div>
@@ -183,7 +183,7 @@ if(hero&&F.length>1){
 }
 
 var box=document.querySelector('.tq');
-if(box){var Q=[["open every present at midnight and have none left in the morning", "open one a day and still have three left at New Year"], ["build a snowman that melts by lunchtime but waves at you first", "build one that lasts till March and never moves"], ["have a tree that decorates itself badly", "decorate it yourself and have one bauble always fall off"], ["sing every carol perfectly but only when nobody is listening", "sing them badly in front of everybody and make them laugh"], ["put the star on the tree every year", "be the one who switches the lights on for the first time"]],qi=0,o=box.querySelectorAll('.tq-opt'),cnt=box.querySelector('.tq-count'),
+if(box){var Q=[["carry a bag that always smells of one old banana", "sit in a room that always smells of one wet dog"], ["bite something that crunches when it should not", "bite something that squeaks when it should not"], ["sit on a chair somebody has just left", "sit on a chair that is inexplicably cold"], ["have feet that leave footprints indoors", "have hands that leave fingerprints on everything"], ["wear a jumper full of static for a day", "wear trousers that rustle very loudly"]],qi=0,o=box.querySelectorAll('.tq-opt'),cnt=box.querySelector('.tq-count'),
   nx=box.querySelector('.tq-next'),play=box.querySelector('.tq-play'),end=box.querySelector('.tq-end');
  function showq(){for(var k=0;k<2;k++){o[k].textContent=Q[qi][k];o[k].className='tq-opt';}
   nx.hidden=true;cnt.hidden=false;cnt.textContent=(qi+1)+' / '+Q.length;}
